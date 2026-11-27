@@ -1,18 +1,383 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta name="theme-color" content="#171321" />
 
-<head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="./assets/css/style.css">
-    <title>Project</title>
-</head>
+        <title>Skills Check 015 — Rounded Rectangle</title>
 
-<body>
-    start
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 
-    <script src="./assets/js/main.js"></script>
-</body>
+        <link
+            href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+            rel="stylesheet"
+        />
 
+        <link rel="stylesheet" href="./assets/css/style.css" />
+    </head>
+
+    <body>
+        <div class="app-shell">
+            <!-- =================================
+             HEADER
+        ================================== -->
+
+            <header class="topbar">
+                <a href="#" class="brand">
+                    <span class="brand-icon">R.</span>
+                    <span class="brand-name">Radius<span>Lab</span></span>
+                </a>
+
+                <div class="topbar-meta">
+                    <span class="course-label">CSS COLLECTION</span>
+                    <span class="course-number">015</span>
+                </div>
+
+                <a
+                    href="https://freetimezp.github.io/roadmap-web-coding/"
+                    class="roadmap-link"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    Roadmap <span>↗</span>
+                </a>
+            </header>
+
+            <main class="main-content">
+                <!-- =================================
+                 HERO
+            ================================== -->
+
+                <section class="hero">
+                    <div class="hero-content">
+                        <div class="eyebrow">
+                            <span class="eyebrow-dot"></span>
+                            SKILLS CHECK / 015
+                        </div>
+
+                        <h1>
+                            Round<br />
+                            <span class="hero-accent">things.</span>
+                        </h1>
+
+                        <p class="hero-description">
+                            Four corners, endless possibilities. Test your
+                            knowledge of CSS border-radius and discover how
+                            simple values create completely different shapes.
+                        </p>
+
+                        <div class="hero-tags">
+                            <span>CSS</span>
+                            <span>20 QUESTIONS</span>
+                            <span>BEGINNER → INTERMEDIATE</span>
+                        </div>
+
+                        <button class="start-button" id="start-button">
+                            <span>Start challenge</span>
+                            <span class="start-arrow">↗</span>
+                        </button>
+                    </div>
+
+                    <!-- Decorative Artwork -->
+
+                    <div class="hero-art" aria-hidden="true">
+                        <div class="art-grid"></div>
+
+                        <div class="art-shape art-shape-one">
+                            <span>12px</span>
+                        </div>
+
+                        <div class="art-shape art-shape-two">
+                            <span>48px</span>
+                        </div>
+
+                        <div class="art-shape art-shape-three"></div>
+
+                        <div class="art-circle"></div>
+
+                        <div class="art-label art-label-one">TOP LEFT</div>
+
+                        <div class="art-label art-label-two">BORDER RADIUS</div>
+
+                        <div class="art-sticker">
+                            <span>CSS</span>
+                            <strong>015</strong>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- =================================
+                 OVERVIEW
+            ================================== -->
+
+                <section class="quiz-overview">
+                    <article class="overview-card">
+                        <span class="overview-label">TOTAL QUESTIONS</span>
+                        <strong>20</strong>
+                        <span class="overview-caption">One point each</span>
+                    </article>
+
+                    <article class="overview-card">
+                        <span class="overview-label">TOPIC</span>
+                        <strong>Radius</strong>
+                        <span class="overview-caption">
+                            CSS shapes & corners
+                        </span>
+                    </article>
+
+                    <article class="overview-card">
+                        <span class="overview-label">YOUR GOAL</span>
+                        <strong>100%</strong>
+                        <span class="overview-caption">
+                            Learn with every answer
+                        </span>
+                    </article>
+                </section>
+
+                <!-- =================================
+                 QUIZ SECTION
+            ================================== -->
+
+                <section class="quiz-section hidden" id="quiz-section">
+                    <div class="quiz-header">
+                        <div>
+                            <span class="quiz-label">KNOWLEDGE CHECK</span>
+                            <h2>Shape your knowledge.</h2>
+                        </div>
+
+                        <div class="question-counter">
+                            <span id="current-question">01</span>
+                            <span class="counter-divider">/</span>
+                            <span id="total-questions">20</span>
+                        </div>
+                    </div>
+
+                    <div class="progress-info">
+                        <span>YOUR PROGRESS</span>
+                        <span id="progress-text">0% completed</span>
+                    </div>
+
+                    <div class="progress-track">
+                        <div class="progress-fill" id="progress-fill"></div>
+                    </div>
+
+                    <!-- Question Card -->
+
+                    <div class="question-card" id="question-card">
+                        <div class="question-topline">
+                            <span
+                                class="question-category"
+                                id="question-category"
+                            >
+                                BORDER RADIUS
+                            </span>
+
+                            <span class="question-points">+1 POINT</span>
+                        </div>
+
+                        <h3 class="question-title" id="question-text">
+                            Loading question...
+                        </h3>
+
+                        <!-- Code Example -->
+
+                        <div
+                            class="question-code hidden"
+                            id="question-code-wrap"
+                        >
+                            <div class="code-header">
+                                <div class="code-dots">
+                                    <span></span>
+                                    <span></span>
+                                    <span></span>
+                                </div>
+
+                                <span>style.css</span>
+                            </div>
+
+                            <pre><code id="question-code"></code></pre>
+                        </div>
+
+                        <!-- Answers -->
+
+                        <div
+                            class="answers-grid"
+                            id="answers-grid"
+                            role="group"
+                            aria-label="Answer options"
+                        ></div>
+
+                        <!-- Feedback -->
+
+                        <div
+                            class="feedback-box hidden"
+                            id="feedback-box"
+                            aria-live="polite"
+                        >
+                            <div class="feedback-icon" id="feedback-icon">
+                                ✓
+                            </div>
+
+                            <div class="feedback-content">
+                                <strong id="feedback-title">Correct!</strong>
+                                <p id="feedback-text"></p>
+                            </div>
+
+                            <span class="feedback-points" id="feedback-points">
+                                +1
+                            </span>
+                        </div>
+
+                        <!-- Question Footer -->
+
+                        <div class="question-footer">
+                            <div class="question-hint-wrap">
+                                <span class="question-hint" id="question-hint">
+                                    Select the best answer
+                                </span>
+
+                                <div class="keyboard-hint">
+                                    <kbd>1</kbd>
+                                    <kbd>2</kbd>
+                                    <kbd>3</kbd>
+                                    <kbd>4</kbd>
+                                    <span>to answer</span>
+                                </div>
+                            </div>
+
+                            <button
+                                class="next-button"
+                                id="next-button"
+                                disabled
+                            >
+                                <span>Next question</span>
+                                <span>→</span>
+                            </button>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- =================================
+                 RESULTS
+            ================================== -->
+
+                <section class="results-section hidden" id="results-section">
+                    <div class="results-card">
+                        <div class="results-decoration" aria-hidden="true">
+                            <span class="result-shape result-shape-one"></span>
+                            <span class="result-shape result-shape-two"></span>
+                            <span
+                                class="result-shape result-shape-three"
+                            ></span>
+                        </div>
+
+                        <span class="results-eyebrow">
+                            SKILLS CHECK COMPLETED
+                        </span>
+
+                        <h2 id="result-heading">Nicely rounded!</h2>
+
+                        <p class="results-description" id="result-message">
+                            Your CSS knowledge is taking shape.
+                        </p>
+
+                        <div class="score-circle" id="score-circle">
+                            <div class="score-inner">
+                                <strong id="score-percentage">0%</strong>
+                                <span>YOUR SCORE</span>
+                            </div>
+                        </div>
+
+                        <div class="result-stats">
+                            <div>
+                                <strong id="correct-count">0</strong>
+                                <span>Correct</span>
+                            </div>
+
+                            <div>
+                                <strong id="incorrect-count">0</strong>
+                                <span>Incorrect</span>
+                            </div>
+
+                            <div>
+                                <strong id="result-time">0:00</strong>
+                                <span>Time</span>
+                            </div>
+                        </div>
+
+                        <div class="results-actions">
+                            <button class="restart-button" id="restart-button">
+                                <span>Try again</span>
+                                <span>↻</span>
+                            </button>
+
+                            <a
+                                class="roadmap-button"
+                                href="https://freetimezp.github.io/roadmap-web-coding/"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                            >
+                                Back to roadmap ↗
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Answer Review -->
+
+                    <div class="review-section">
+                        <div class="review-heading">
+                            <div>
+                                <span class="section-label">
+                                    LEARNING REVIEW
+                                </span>
+                                <h3>Review your answers.</h3>
+                            </div>
+
+                            <span id="review-count">20 questions</span>
+                        </div>
+
+                        <div class="review-list" id="review-list"></div>
+                    </div>
+                </section>
+
+                <!-- =================================
+                 LEARNING NOTE
+            ================================== -->
+
+                <section class="learning-note" id="learning-note">
+                    <div class="note-icon">✳</div>
+
+                    <div>
+                        <span>REMEMBER THIS</span>
+
+                        <p>
+                            The <code>border-radius</code> property controls the
+                            curvature of an element's corners. You can use one
+                            value, four individual values, percentages, or
+                            elliptical radii to create different shapes.
+                        </p>
+                    </div>
+                </section>
+            </main>
+
+            <!-- =================================
+             FOOTER
+        ================================== -->
+
+            <footer class="footer">
+                <a href="#" class="footer-brand">
+                    <span class="brand-icon">R.</span>
+                    RadiusLab
+                </a>
+
+                <span>SKILLS CHECK 015 — ROUNDED RECTANGLE</span>
+
+                <span>KEEP EXPERIMENTING.</span>
+            </footer>
+        </div>
+
+        <script src="./assets/js/main.js"></script>
+    </body>
 </html>
